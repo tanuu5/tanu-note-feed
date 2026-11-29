@@ -1,5 +1,10 @@
 [
   {
+    "title": "「LLMは人間を信用しない」論文を、最新のClaudeで試したら逆だった",
+    "publishedAt": "2026-11-29T23:30:00+09:00",
+    "url": "https://note.com/tank_ai/n/nd1012c842f46"
+  },
+  {
     "title": "Claudeとトマト「Sol」の100日、その後：広まった別れの言葉と、原文の違い",
     "publishedAt": "2026-11-28T02:00:00+09:00",
     "url": "https://note.com/tank_ai/n/n572127cdecee"
@@ -13,10 +18,5 @@
     "title": "Claude Code で個人情報を誤って公開しない設定方法：CLAUDE.md・フック・pre-push の4段の網",
     "publishedAt": "2026-11-27T20:00:00+09:00",
     "url": "https://note.com/tank_ai/n/nb7031471464c"
-  },
-  {
-    "title": "Gemini 4の自画像：Neonは天使になり、Claudeは顔の代わりにカーソルを置いた",
-    "publishedAt": "2026-11-27T19:00:00+09:00",
-    "url": "https://note.com/tank_ai/n/n7dc6cdac3da1"
   }
 ]
