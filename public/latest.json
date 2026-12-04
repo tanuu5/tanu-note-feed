@@ -1,5 +1,10 @@
 [
   {
+    "title": "AIの偏りは言語で動くのか：論文の「モデルの5倍」を、今のClaudeで1万3,440本確かめた",
+    "publishedAt": "2026-12-04T23:45:10+09:00",
+    "url": "https://note.com/tank_ai/n/n9a1d99b6a417"
+  },
+  {
     "title": "Geminiの学習オフに、もう月950円はいらない？：履歴と学習が別々になった",
     "publishedAt": "2026-12-02T13:00:00+09:00",
     "url": "https://note.com/tank_ai/n/nde85605a08f0"
@@ -13,10 +18,5 @@
     "title": "Claude Codeを毎日使って70日：Sonnet 4.6のバイブコーディングから、作業の9割へ",
     "publishedAt": "2026-12-01T23:00:00+09:00",
     "url": "https://note.com/tank_ai/n/ndfe0bbd043fb"
-  },
-  {
-    "title": "Claude Code × Blender：12.5cmのClawdを写実の世界に置く7つのコツ",
-    "publishedAt": "2026-12-01T20:00:00+09:00",
-    "url": "https://note.com/tank_ai/n/nb5fede19e728"
   }
 ]
