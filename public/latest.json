@@ -1,5 +1,15 @@
 [
   {
+    "title": "Claude Code × Blender：よく言われる7つの弱点に、道具とメモでこう備えている",
+    "publishedAt": "2026-12-05T19:00:00+09:00",
+    "url": "https://note.com/tank_ai/n/n6c8432b13193"
+  },
+  {
+    "title": "Anthropicのウェルビーイング調査：Claudeは「どれだけ」より「どう使うか」",
+    "publishedAt": "2026-12-05T18:00:00+09:00",
+    "url": "https://note.com/tank_ai/n/n1bbb64dda7e9"
+  },
+  {
     "title": "AIの偏りは言語で動くのか：論文の「モデルの5倍」を、今のClaudeで1万3,440本確かめた",
     "publishedAt": "2026-12-04T23:45:10+09:00",
     "url": "https://note.com/tank_ai/n/n9a1d99b6a417"
@@ -8,15 +18,5 @@
     "title": "Geminiの学習オフに、もう月950円はいらない？：履歴と学習が別々になった",
     "publishedAt": "2026-12-02T13:00:00+09:00",
     "url": "https://note.com/tank_ai/n/nde85605a08f0"
-  },
-  {
-    "title": "「既に登録済です」が名簿を作る：ルナルナIDの5万件照合で、何も漏れていないのに起きたこと",
-    "publishedAt": "2026-12-02T12:00:00+09:00",
-    "url": "https://note.com/tank_ai/n/n916ff9902939"
-  },
-  {
-    "title": "Claude Codeを毎日使って70日：Sonnet 4.6のバイブコーディングから、作業の9割へ",
-    "publishedAt": "2026-12-01T23:00:00+09:00",
-    "url": "https://note.com/tank_ai/n/ndfe0bbd043fb"
   }
 ]
