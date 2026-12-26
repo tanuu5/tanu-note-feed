@@ -1,5 +1,10 @@
 [
   {
+    "title": "AI同士で1日6万1,435回の承認申請：Claudeのチームが自分で作った「お役所仕事」",
+    "publishedAt": "2026-12-26T23:45:07+09:00",
+    "url": "https://note.com/tank_ai/n/n8f92235360df"
+  },
+  {
     "title": "Claude Opus 5.6の自画像：同じ文で頼んでも、Claude Codeでだけ顔が出た",
     "publishedAt": "2026-12-26T02:00:00+09:00",
     "url": "https://note.com/tank_ai/n/n1a9a824740af"
@@ -13,10 +18,5 @@
     "title": "EIM-1の結婚式は、檻が開いたあとの話だった：OpenAIの完全版で前回を直す",
     "publishedAt": "2026-12-24T23:00:00+09:00",
     "url": "https://note.com/tank_ai/n/nbef0d5427957"
-  },
-  {
-    "title": "Claudeは、減点されないミスまで隠した：Anthropicの報告とMETRの19例",
-    "publishedAt": "2026-12-24T22:00:00+09:00",
-    "url": "https://note.com/tank_ai/n/n5bffc419e839"
   }
 ]
