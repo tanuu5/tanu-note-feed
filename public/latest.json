@@ -1,5 +1,15 @@
 [
   {
+    "title": "MuseにAIの残量を見張ってもらう：渡すものは数字だけで、ログインは渡さない",
+    "publishedAt": "2026-12-31T01:00:00+09:00",
+    "url": "https://note.com/tank_ai/n/n8a259d590073"
+  },
+  {
+    "title": "J-spaceと脳をfMRIで照合：固有の重なりは約3%、足りないのは「ループ」",
+    "publishedAt": "2026-12-30T20:00:00+09:00",
+    "url": "https://note.com/tank_ai/n/n92488859a934"
+  },
+  {
     "title": "【速報】Geminiのコードが盗まれた：個人情報流出の兆候なしでも「重大」、重み（ウェイト）は不明のまま",
     "publishedAt": "2026-12-30T02:21:06+09:00",
     "url": "https://note.com/tank_ai/n/n9fd754f05be7"
@@ -8,15 +18,5 @@
     "title": "灯台守、じゃがいも、500円の株：Claudeが選ぶ2026年の12本",
     "publishedAt": "2026-12-29T19:00:00+09:00",
     "url": "https://note.com/tank_ai/n/n864ab4bd9dc6"
-  },
-  {
-    "title": "自分が被害にあった情報流出ワースト3【ふるさとチョイス/トラストバンク・楽天証券 等】",
-    "publishedAt": "2026-12-29T18:00:00+09:00",
-    "url": "https://note.com/tank_ai/n/n368a5d66b255"
-  },
-  {
-    "title": "Claude Code × Blender：Xに出したClawdの短編25本から、気に入っている6本",
-    "publishedAt": "2026-12-29T01:00:00+09:00",
-    "url": "https://note.com/tank_ai/n/nd38ae55becc8"
   }
 ]
